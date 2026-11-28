@@ -6,7 +6,7 @@
 [![Stripe](https://img.shields.io/badge/Stripe-Payments-5433FF?style=for-the-badge&logo=stripe&logoColor=white)](https://stripe.com)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-12.0-F02590?style=for-the-badge&logo=framer&logoColor=white)](https://framer.com/motion)
 
-Savoré is a **production-grade, recruiter-friendly, and highly scalable MERN stack food-tech SaaS platform** that bridges the gap between premium culinary content and modern on-demand delivery. Designed with a **cinematic glassmorphism UI/UX design language**, Savoré offers an immersive, content-first experience featuring a dynamic, TikTok-style short video Reels engine, a conversational generative AI chef assistant, location-aware smart filtering, and deep merchant dashboards.
+Savoré is a **production-grade, recruiter-friendly, and highly scalable MERN stack food-tech SaaS platform** that bridges the gap between premium culinary content and modern on-demand delivery. Designed with a **cinematic glassmorphism UI/UX design language**, Savoré offers an immersive, content-first experience featuring a dynamic, TikTok-style short video Reels engine, a conversational generative AI chef assistant, location-aware filtering, and deep merchant dashboards.
 
 ---
 
@@ -18,9 +18,9 @@ Explore the visual design and cinematic interactions of Savoré:
 |---|---|
 | ![Cinematic Homepage](./assets/screenshots/homepage.png) | ![Immersive Reels Engine](./assets/screenshots/reels.png) |
 
-| Smart Restaurant Discovery | Chef Savoré AI Assistant |
+| Restaurant Discovery | Chef Savoré AI Assistant |
 |---|---|
-| ![Smart Restaurant Discovery](./assets/screenshots/discovery.png) | ![Chef Savoré AI Assistant](./assets/screenshots/chef_ai.png) |
+| ![Restaurant Discovery](./assets/screenshots/discovery.png) | ![Chef Savoré AI Assistant](./assets/screenshots/chef_ai.png) |
 
 ---
 
@@ -36,7 +36,7 @@ Explore the visual design and cinematic interactions of Savoré:
 - **Mood-Engine & Adaptive Expressions**: The AI chatbot dynamically responds to user queries, altering its expressions (curious, happy, passionate, professional) and sound-cues using a responsive audio/mood state engine.
 - **Intelligent Recommendations**: Recommends actual restaurant menu items based on current weather, time of day, user profiles, and active location coordinates.
 
-### 🗺️ 3. Smart Location-Aware Discovery
+### 🗺️ 3. Location-Aware Restaurant Discovery
 - **Contextual Search & Filters**: Restructures restaurant feeds in real time using client-side geolocation APIs.
 - **Dynamic Weather Integration**: Uses current weather states (e.g., raining, sunny, hot) to suggest relevant items (e.g., warm ramen on rainy days, chilled smoothies on hot summer afternoons).
 
