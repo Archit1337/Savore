@@ -32,13 +32,13 @@ Explore the visual design and cinematic interactions of Savoré:
 - **Context Synchronization**: Active reels dynamically synchronise food item states with the cart context.
 
 ### 🤖 2. Chef Savoré AI Assistant
-- **Google Gemini Generative AI**: Powered by Google’s Gemini model, Chef Savoré is a persistent, location-aware chatbot that acts as a personal culinary guide.
-- **Mood-Engine & Adaptive Expressions**: The AI chatbot dynamically responds to user queries, altering its expressions (curious, happy, passionate, professional) and sound-cues using a responsive audio/mood state engine.
-- **Intelligent Recommendations**: Recommends actual restaurant menu items based on current weather, time of day, user profiles, and active location coordinates.
+- **Dual-Provider Generative AI**: Powered by Groq Cloud LPU (`qwen/qwen3.8-27b`) for sub-500ms responses with Google Gemini fallback, acting as a personal culinary guide.
+- **Weather & Temporal Intelligence**: Incorporates real-time weather data (temperature, rain, sunshine via Open-Meteo) and time of day to suggest contextual comfort dishes (e.g., warm ramen on chilly days, chilled smoothies or gelato on hot afternoons).
+- **Mood-Engine & Adaptive Expressions**: The mascot dynamically responds to user queries, altering its expressions (curious, happy, passionate, professional, winking) and sound cues using a responsive audio/mood state engine.
 
 ### 🗺️ 3. Location-Aware Restaurant Discovery
-- **Contextual Search & Filters**: Restructures restaurant feeds in real time using client-side geolocation APIs.
-- **Dynamic Weather Integration**: Uses current weather states (e.g., raining, sunny, hot) to suggest relevant items (e.g., warm ramen on rainy days, chilled smoothies on hot summer afternoons).
+- **Contextual Search & Locality Geofencing**: Restructures restaurant catalogs in real time using client-side geolocation and city switching (e.g. Bandra in Mumbai, Indiranagar in Bengaluru), with an option to explore nationwide.
+- **Multi-Faceted Filters & Budget Tiers**: Real-time filtering across 4 price tiers (Budget Eats under ₹300 to Luxury Dining ₹1,500+), customizable delivery radius slider (1–30 km), fast delivery (<30 mins), and international cuisine categories.
 
 ### 💳 4. Flexible Payment Architecture & Stripe Webhooks
 - **Multi-Mode Checkout Engine**: Native support for Cash on Delivery (COD), interactive Card Payment, and an internal Merchant Kitchen Simulation mode with real-time GPS transit tracking.
